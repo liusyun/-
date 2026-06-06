@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:桌面宠物}",
+            "name": "Debug LearnPet",
+            "target": "LearnPet",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug LearnPet"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:桌面宠物}",
+            "name": "Release LearnPet",
+            "target": "LearnPet",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release LearnPet"
+        }
+    ]
+}
